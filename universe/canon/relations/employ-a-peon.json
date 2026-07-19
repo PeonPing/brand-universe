@@ -1,0 +1,9 @@
+[
+  { "from": "the-peon", "rel": "appears-in", "to": "employ-a-peon", "note": "the mascot is the protagonist" },
+  { "from": "the-tavern", "rel": "appears-in", "to": "employ-a-peon", "note": "the setting (currently unlocked → gate refuses)" },
+  { "from": "sound-notification", "rel": "appears-in", "to": "employ-a-peon", "note": "the core product motif" },
+  { "from": "peon-mark", "rel": "derived-from", "to": "the-peon", "note": "the logo is a crop of the orc's face" },
+  { "from": "the-horde", "rel": "crossover-with", "to": "the-peon", "note": "the Horde is a crowd of the same Peon design" },
+  { "from": "the-horde", "rel": "appears-in", "to": "for-the-horde", "note": "community/milestone story" },
+  { "from": "peon-token", "rel": "appears-in", "to": "for-the-horde", "note": "$PEON is part of the community layer" }
+]

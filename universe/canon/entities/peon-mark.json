@@ -1,0 +1,28 @@
+{
+  "id": "peon-mark",
+  "kind": "motif",
+  "originStory": "employ-a-peon",
+  "authority": { "lockedBy": "gary", "lockedOn": "2026-07-19" },
+  "structured": {
+    "sheets": {
+      "hero": "reference/peon-mark/peon-icon.png",
+      "detail": "reference/peon-mark/og-image.png"
+    },
+    "requiredForRender": [],
+    "invariants": [
+      "green-orc-face-three-quarter-or-front",
+      "amber-eyes-heavy-brow-lower-fangs",
+      "reads-clearly-at-favicon-size"
+    ]
+  },
+  "prose": {
+    "lore": "The peon-mark is the PeonPing logo: a cropped green orc face used as favicon, app/dock icon (peon-ping-avatar), and the closing ornament on brand assets. It is the smallest, most-repeated carrier of the brand.",
+    "rules": "Keep the orc face recognizable at tiny sizes. Use the real icon file as the mark; do not redraw the logo freehand. It is the closing ornament of the universe (identity.closingOrnament)."
+  },
+  "provenance": {
+    "goldenSources": [
+      "peon-ping/docs/peon-icon.png (the shipped favicon/app icon)",
+      "peon-ping/docs/og-image.png (the shipped social share card)"
+    ]
+  }
+}

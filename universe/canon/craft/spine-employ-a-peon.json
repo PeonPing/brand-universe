@@ -1,0 +1,8 @@
+{
+  "id": "employ-a-peon-spine",
+  "kind": "spine",
+  "name": "employ-a-peon",
+  "summary": "The problem-and-relief arc PeonPing sells: you are alone babysitting a silent terminal; you employ a Peon; the Peon watches and pings you; you get your focus back.",
+  "rules": "A property on this spine must move from 'developer stuck watching/waiting' to 'Peon has it handled'. The Peon is a friendly worker who removes drudgery, never a gimmick bolted on. End on relief/celebration, not fear-of-missing-out.",
+  "origin": "Distilled from PeonPing's positioning: 'Stop babysitting your terminal. Employ a Peon today.' (peon-ping/README.md, peonping.com)."
+}

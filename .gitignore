@@ -1,0 +1,19 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+*.credentials.json
+service-account*.json
+
+# python
+__pycache__/
+*.pyc

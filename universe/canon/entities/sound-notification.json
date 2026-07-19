@@ -1,0 +1,36 @@
+{
+  "id": "sound-notification",
+  "kind": "motif",
+  "originStory": "employ-a-peon",
+  "authority": { "lockedBy": "gary", "lockedOn": "2026-07-19" },
+  "structured": {
+    "sheets": {
+      "hero": "reference/sound-notification/work-complete-banner.png"
+    },
+    "requiredForRender": [],
+    "invariants": [
+      "a-voice-line-caption-in-quotes",
+      "screen-or-banner-showing-the-event",
+      "maps-to-a-real-CESP-category"
+    ]
+  },
+  "prose": {
+    "lore": "The core PeonPing motif: a character voice line + on-screen banner fires when your AI coding agent hits an event. The Peon shouts a Warcraft line and a big banner (WORK COMPLETE!) appears. This is the sound-pack / notification motif, standardized as OpenPeon / CESP v1.0.",
+    "rules": "Voice-line captions are the REAL CESP lines mapped to their categories (see cesp map below); do not invent lines that break the Warcraft-Peon voice. When art shows a notification, show a short line in quotes and/or a banner. Keep the on-screen text short (image models render short text best).",
+    "cesp": {
+      "session.start": ["Ready to work!", "Something need doing?"],
+      "task.complete": ["Work complete.", "Work, work."],
+      "task.acknowledge": ["I can do that.", "Be happy to.", "Okie dokie."],
+      "input.required": ["Hmm?", "What you want?", "Yes?"],
+      "task.error": ["Me not that kind of orc!", "Ugh."],
+      "resource.limit": ["Why not?"],
+      "user.spam": ["Whaaat?", "Me busy, leave me alone!", "No time for play."]
+    }
+  },
+  "provenance": {
+    "sourceOfTruth": "peon-ping/README.md 'What you'll hear' table + openpeon CESP v1.0 spec (9 event categories).",
+    "goldenSources": [
+      "peonping_x_bot_repos/assets/2026-02-13-20-40-00-peonping-mascot-community-love.png (blessed: orc holding up a screen/banner)"
+    ]
+  }
+}

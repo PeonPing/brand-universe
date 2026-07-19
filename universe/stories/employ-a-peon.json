@@ -1,0 +1,23 @@
+{
+  "id": "employ-a-peon",
+  "status": "full",
+  "logline": "A developer, alone and babysitting a silent terminal, employs a Peon; the Peon watches the AI agent and pings when it finishes, needs permission, or errors, and the developer gets their focus back.",
+  "spine": "employ-a-peon",
+  "refrain": "Stop babysitting your terminal. Employ a Peon today.",
+  "register": {
+    "id": "warcraft-tavern-warm",
+    "anchor": "reference/register/style-anchor.png",
+    "anchoredToRealArt": null,
+    "rejectedPoles": ["photoreal", "anime", "flat-vector", "washed-out", "grimdark-horror", "cutesy-chibi"]
+  },
+  "features": ["the-peon", "the-tavern", "sound-notification"],
+  "beats": [
+    { "n": 1, "text": "A developer tabs away from a running AI coding agent and loses fifteen minutes of flow to a terminal that never told them it was done.", "location": null, "characters": [], "provenance": "peon-ping/README.md opening: 'You tab away, lose focus, and waste 15 minutes getting back into flow.'" },
+    { "n": 2, "text": "Enter the Peon: a green orc worker in a warm tavern who takes the job of watching the terminal. 'Ready to work!'", "location": "the-tavern", "characters": ["the-peon"], "provenance": "CESP session.start lines ('Ready to work!', 'Something need doing?') + mascot lore." },
+    { "n": 3, "text": "The agent finishes. A Warcraft voice line fires and a big banner reads WORK COMPLETE! The developer hears it from another app.", "location": "the-tavern", "characters": ["the-peon"], "provenance": "CESP task.complete ('Work complete.', 'Work, work.') + overlay-banner feature; golden asset work-complete-hero." },
+    { "n": 4, "text": "When the agent needs permission or hits an error, the Peon pings differently ('Hmm?', 'Me not that kind of orc!'), so the developer only comes back when it matters.", "location": "the-tavern", "characters": ["the-peon"], "provenance": "CESP input.required + task.error rows in peon-ping/README.md 'What you'll hear'." },
+    { "n": 5, "text": "Relief and celebration: the developer keeps their focus, the Peon does the babysitting. Employ a Peon today.", "location": "the-tavern", "characters": ["the-peon"], "provenance": "PeonPing positioning line: 'Stop babysitting your terminal. Employ a Peon today.'" }
+  ],
+  "writesBack": [],
+  "gates": { "wordsBlessed": null, "subjectApproval": null }
+}

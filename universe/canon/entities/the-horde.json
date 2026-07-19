@@ -1,0 +1,26 @@
+{
+  "id": "the-horde",
+  "kind": "group",
+  "originStory": "for-the-horde",
+  "authority": { "lockedBy": "gary", "lockedOn": "2026-07-19" },
+  "structured": {
+    "sheets": {
+      "hero": "reference/the-horde/for-the-horde.png"
+    },
+    "requiredForRender": [],
+    "invariants": [
+      "many-green-orcs-same-peon-design",
+      "horde-red-banners-with-gold-lettering",
+      "one-hero-peon-leads-the-crowd"
+    ]
+  },
+  "prose": {
+    "lore": "The Horde is the PeonPing community: the developers who employ Peons, the pack authors who ship OpenPeon sound packs, and the $PEON holders. Rendered as a sea of orcs behind a banner ('FOR THE HORDE!'), it turns individual users into a movement. Used for milestones (GitHub stars, holders, integrations, VS Code adopting native sound hooks).",
+    "rules": "A crowd of the same Peon design (not random monsters), Horde-red banners with gold Warcraft lettering, one hero Peon leading. Reserve for community / milestone moments; the single Peon is the default for product and utility art."
+  },
+  "provenance": {
+    "goldenSources": [
+      "peonping_x_bot_repos/assets/2026-02-14-peon-horde.png (blessed hero: FOR THE HORDE!)"
+    ]
+  }
+}

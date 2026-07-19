@@ -1,0 +1,8 @@
+{
+  "id": "token-honest",
+  "kind": "register-rule",
+  "name": "$PEON is a community token, framed honestly",
+  "summary": "$PEON art and copy never promise returns.",
+  "rules": "Always DYOR / for-fun framing. No price predictions, guarantees, or 'investment' language. Visually it is orc treasure (gold coins/crest).",
+  "origin": "peon-ping/README.md Community Token section."
+}

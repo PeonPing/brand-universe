@@ -1,0 +1,8 @@
+{
+  "id": "edit-over-generate",
+  "kind": "register-rule",
+  "name": "Edit a golden, never freehand the character or logo",
+  "summary": "Character/logo consistency comes from passing a real golden reference on every render, never a text-only prompt.",
+  "rules": "New mascot art is produced in image-EDIT mode over a blessed golden ('keep the exact same orc, style, tavern; change only X'). The peon-mark logo is used as the real file, never redrawn by hand.",
+  "origin": "garysheng-peon-ping-mascot-image SKILL.md; agenticstory SPEC 4.6 (identity is guaranteed by passing the reference, not by wording harder)."
+}

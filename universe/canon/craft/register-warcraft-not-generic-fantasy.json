@@ -1,0 +1,8 @@
+{
+  "id": "warcraft-not-generic-fantasy",
+  "kind": "register-rule",
+  "name": "Warcraft tavern, not generic fantasy",
+  "summary": "The world is specifically the Warcraft-III orc idiom: a muscular green orc in spiked red-brown leather in a warm timber tavern.",
+  "rules": "Painted fantasy-illustration finish with warm firelight. No photoreal, no anime, no flat vector, no cutesy chibi, no grimdark horror. The orc is fierce-featured but friendly and hard-working.",
+  "origin": "The established peonping_x_bot mascot art + garysheng-peon-ping-mascot-image skill."
+}

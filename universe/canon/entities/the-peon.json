@@ -1,0 +1,49 @@
+{
+  "id": "the-peon",
+  "kind": "character",
+  "originStory": "employ-a-peon",
+  "fictional": true,
+  "status": "locked",
+  "authority": { "lockedBy": "gary", "lockedOn": "2026-07-19" },
+  "structured": {
+    "sheets": {
+      "forward-fullbody": "reference/the-peon/gabr-peon-fullbody.png",
+      "face-neutral": "reference/the-peon/gabr-peon-face.png",
+      "signature-pose": "reference/the-peon/gabr-peon-face.png",
+      "wc3-model": "reference/the-peon/peon-wc3-model-render.png"
+    },
+    "requiredForRender": ["forward-fullbody", "face-neutral"],
+    "invariants": [
+      "muscular-green-orc-warcraft-style",
+      "spiked-red-brown-leather-armor-with-metal-studs",
+      "pauldrons-red-with-silver-spikes",
+      "brown-leather-belt-and-wrist-guards",
+      "two-lower-fangs-and-pointed-ears",
+      "yellow-amber-eyes-heavy-brow",
+      "fierce-but-celebratory-never-menacing",
+      "always-inside-or-tied-to-the-warcraft-tavern-world"
+    ],
+    "render": {
+      "always": "A single muscular green Warcraft-style orc: green skin, heavy brow, amber eyes, pointed ears, two protruding lower fangs. Spiked red-brown leather armor with metal studs, red pauldrons with silver spikes, brown leather belt and wrist guards. Fierce-but-happy expression; he is a hard worker who loves the job, never a villain. Painted fantasy-illustration finish, warm tavern lighting.",
+      "poses": {
+        "celebrating": { "sheets": ["forward-fullbody", "face-neutral"], "bake": "arms raised or holding up a screen, big fanged grin, confetti; the Warcraft tavern behind (fireplace, skull mounts, barrels, candles)" },
+        "working": { "sheets": ["forward-fullbody", "face-neutral"], "bake": "hunched at a laptop with multiple monitors, focused; energy-drink cans and snacks on a rough wooden desk" }
+      },
+      "qa": ["exactly one orc unless a Horde crowd is called for", "armor is red-brown leather with metal studs, not plate", "expression reads friendly/celebratory not scary", "green skin never grey or brown"]
+    }
+  },
+  "prose": {
+    "voice": "Warcraft III Peon: gravelly, eager, a little put-upon but proud of his work. 'Work, work.' 'Ready to work!' 'Work complete.' 'Me busy, leave me alone!'",
+    "lore": "The Peon is PeonPing's mascot and worker: a Warcraft-style orc laborer you employ to watch your terminal so you do not have to. He pings you when your AI coding agent finishes, needs permission, or errors out. He is the friendly face of 'Stop babysitting your terminal. Employ a Peon today.'",
+    "rules": "Always a muscular green orc in spiked red-brown leather with metal studs. Fierce features but a celebratory, hard-working spirit, never a menacing monster. Keep him in (or clearly of) the Warcraft-style tavern world. Voice lines are the real CESP sound-pack lines; do not invent lore that contradicts the game homage."
+  },
+  "provenance": {
+    "homage": "Homage to the Warcraft III Orc Peon (Blizzard). PeonPing is a fan-made developer tool; the orc worker + voice-line motif riffs on that character.",
+    "goldenSources": [
+      "peonping_x_bot_repos/assets/2026-02-13-20-40-00-peonping-mascot-community-love.png (blessed hero: celebratory orc, tavern)",
+      "peonping_x_bot_repos/peonping-x-bot/workspace/assets/references/ref-original.jpg (blessed reference: orc at the coding desk)",
+      "peon-ping/docs/peon-render.png (the literal WC3 Peon model render used on peonping.com)"
+    ],
+    "generationRecipe": "Use the garysheng-peon-ping-mascot-image skill: image-EDIT mode over a golden reference (never text-only), instructing 'keep the exact same muscular green orc, art style, pose, and Warcraft tavern background' and changing only signs/props/occasion."
+  }
+}

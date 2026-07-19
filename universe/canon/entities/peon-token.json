@@ -1,0 +1,25 @@
+{
+  "id": "peon-token",
+  "kind": "motif",
+  "originStory": "employ-a-peon",
+  "authority": { "lockedBy": "gary", "lockedOn": "2026-07-19" },
+  "structured": {
+    "sheets": {},
+    "requiredForRender": [],
+    "invariants": [
+      "gold-coin-or-crest-treasure-language",
+      "peon-green-and-horde-red-accents",
+      "labelled-PEON-with-leading-dollar-sign"
+    ]
+  },
+  "prose": {
+    "lore": "$PEON is a community token on Base (contract 0xf4bA744229aFB64E2571eef89AaceC2F524e8bA3). It is community-created (DYOR / for fun); PeonPing receives transaction fees that help fund development. In brand art the token reads as orc treasure: gold coins, a coin-crest, a hoard.",
+    "rules": "Always frame $PEON honestly as a community token (DYOR / have fun), never as an investment promise, guarantee, or financial advice. Visually it is gold-coin / treasure language in the tavern palette. Render the token as coins or a crest; the ticker is written '$PEON'. Do not imply an official offering or returns."
+  },
+  "provenance": {
+    "sourceOfTruth": "peon-ping/README.md (Community Token section): Base token, TX fees fund development, DexScreener 0xf4bA744229aFB64E2571eef89AaceC2F524e8bA3.",
+    "goldenSources": [
+      "peonping_x_bot_repos/assets/2026-02-14-peon-wallet-tipping.png (blessed: orc + coins/wallet)"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "the-tavern",
+  "kind": "setting",
+  "originStory": "employ-a-peon",
+  "status": "unlocked",
+  "authority": { "lockedBy": null, "lockedOn": null },
+  "contract": {
+    "turnaround": null,
+    "emptyPlates": null,
+    "blueprint": null,
+    "map": "A Warcraft-style orc tavern / work-hut: rough-hewn timber walls and log beams, a stone fireplace with a live fire, wooden barrels, hanging candles and lanterns, animal-skull mounts and horned skulls on the walls, a fur pelt or two, a heavy wooden work-table. A window sometimes looks out on a distant erupting volcano / molten mountains at dusk.",
+    "blocking": "The Peon works at the wooden table (laptop + extra monitors) or stands center holding up a screen. Fireplace and skull mounts frame the background; barrels and candles fill the edges. Warm firelight is the key light.",
+    "dressing": "Skull mounts (some with glowing ember eyes), barrels, candles, lanterns, fur pelts, a stone fireplace, bones, energy-drink cans and snack wrappers on the desk, a distant volcano through the window. Warm amber/orange firelight against deep brown timber."
+  },
+  "prose": {
+    "lore": "The tavern is where the Peon lives and works. It is the PeonPing world: a cozy-but-rugged Warcraft orc hut that reframes the lonely act of watching a terminal as a warm place with a hard-working friend in it.",
+    "rules": "The setting is DELIBERATELY UNLOCKED. We have mood/dressing references and descriptors, but no clean empty-plate turnaround or blueprint yet, so the load-bearing gate correctly REFUSES to render a spread located here until those plates are produced and this entity is set to status:locked. That refusal is the feature (SPEC 3.2). To lock it: generate an empty tavern turnaround + per-angle empty plates + a blueprint, drop them under reference/the-tavern/, fill the contract fields, and flip status to locked."
+  },
+  "provenance": {
+    "goldenSources": [
+      "peonping_x_bot_repos/assets/2026-02-13-20-40-00-peonping-mascot-community-love.png",
+      "peonping_x_bot_repos/peonping-x-bot/workspace/assets/references/ref-original.jpg"
+    ]
+  }
+}

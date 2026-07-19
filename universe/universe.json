@@ -1,0 +1,39 @@
+{
+  "name": "peonping",
+  "assetRoot": ".",
+  "spec": {
+    "framework": "agenticstory",
+    "version": "0.4.1",
+    "wiki": "https://agenticstory.wiki",
+    "conformsTo": "https://agenticstory.wiki/spec v0.4.1"
+  },
+  "identity": {
+    "mark": "Employ a Peon today.",
+    "platformUniverseId": "peonping",
+    "theme": "peon-orc-green",
+    "closingOrnament": "peon-mark",
+    "palette": {
+      "orcGreen": "#5a9e2f",
+      "orcGreenDeep": "#3f7a1f",
+      "hordeRed": "#b1281f",
+      "leatherBrown": "#6b3f22",
+      "steelStud": "#b9c0c6",
+      "emberGold": "#ffab01",
+      "tavernNight": "#1c1207",
+      "boneWhite": "#e8ddc7"
+    },
+    "voice": {
+      "capitalize": ["Peon", "Horde", "Warcraft", "Claude Code", "Codex", "Peon Trainer"],
+      "oneWord": ["PeonPing", "OpenPeon", "peon-ping"]
+    },
+    "subjectApproval": {
+      "realLivingPerson": "requires-blessing"
+    },
+    "register": {
+      "name": "Warcraft-style painted fantasy illustration",
+      "anchor": "reference/register/style-anchor.png",
+      "rejectedPoles": ["photoreal", "anime", "flat-vector", "washed-out", "grimdark-horror", "cutesy-chibi"]
+    }
+  },
+  "note": "Typed brand canon (the CARTRIDGE) for the PeonPing universe (agenticstory schema v0.4.1). This is a version-controlled Agentic Brand Universe per the standard at https://agenticbranduniverse.com: characters, settings, motifs, and rules plus blessed golden assets, in a typed git repo an Agentic Brand OS runtime loads to generate on-brand deliverables. Structured/load-bearing records live in canon/; how PeonPing sounds and looks live in brand-os/VOICE.md + brand-os/BRAND-RULES.md. Self-contained: every referenced asset resolves under assetRoot inside this repo. Validated by the agenticstory engine; the reference framework spec is at https://agenticstory.wiki."
+}
