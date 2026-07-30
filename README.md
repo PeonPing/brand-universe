@@ -85,7 +85,7 @@ universe/canon/scripts/assert.sh validate          # → validate [peonping]: OK
 ```
 
 The gate resolves the engine at
-`~/Documents/github-repos/agenticstory/engine`; override with
+`~/Documents/github-repos/agentic-brand-universe/engine`; override with
 `AGENTICSTORY_ENGINE` if it moves.
 
 ## Generating on-brand assets
